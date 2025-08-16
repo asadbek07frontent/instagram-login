@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "reactTailwind2",
+			"path": "../reactTailwind2"
+		},
+		{
+			"name": "node_modules",
+			"path": "../ReactTailwind/node_modules"
+		}
+	],
+	"settings": {}
+}
